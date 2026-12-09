@@ -1,12 +1,13 @@
-# Leetcode-DSA
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0876-middle-of-the-linked-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0876-middle-of-the-linked-list](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0876-middle-of-the-linked-list) |
-<!---LeetCode Topics End-->
+
+# LeetCode DSA Progress
+
+Tracking my Data Structures and Algorithms preparation using C++.
+
+## Progress
+
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | Two Sum | Easy | [Solution](./0001-two-sum/) |
+| 3 | Longest Substring Without Repeating Characters | Medium | [Solution](./0003-longest-substring/) |
+| 11 | Container With Most Water | Medium | [Solution](./0011-container-with-most-water/) |
+
