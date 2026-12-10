@@ -63,12 +63,14 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0409-longest-palindrome) |
 | [1189-maximum-number-of-balloons](https://github.com/Ankita01git/Leetcode-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0409-longest-palindrome) |
 | [1189-maximum-number-of-balloons](https://github.com/Ankita01git/Leetcode-DSA/tree/master/1189-maximum-number-of-balloons) |
@@ -81,4 +83,8 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0409-longest-palindrome) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
