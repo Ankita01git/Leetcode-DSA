@@ -64,12 +64,15 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/Ankita01git/Leetcode-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/Ankita01git/Leetcode-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/Ankita01git/Leetcode-DSA/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
