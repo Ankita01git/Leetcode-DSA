@@ -57,3 +57,19 @@ Tracking my Data Structures and Algorithms preparation using C++.
 ## About
 
 Solutions are written in C++ while practising Data Structures and Algorithms.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+## String
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
+<!---LeetCode Topics End-->
