@@ -63,6 +63,7 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0409-longest-palindrome) |
@@ -70,6 +71,7 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0409-longest-palindrome) |
@@ -86,5 +88,10 @@ Solutions are written in C++ while practising Data Structures and Algorithms.
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/Ankita01git/Leetcode-DSA/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
